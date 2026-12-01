@@ -1,5 +1,5 @@
 {
-  "name": "filemint-tmp",
+  "name": "filenexa",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,9 +9,35 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@ffmpeg/core": "^0.12.10",
+    "@ffmpeg/ffmpeg": "^0.12.15",
+    "@ffmpeg/util": "^0.12.2",
+    "@types/diff": "^7.0.2",
+    "@types/dompurify": "^3.0.5",
+    "@types/js-yaml": "^4.0.9",
+    "@types/papaparse": "^5.5.2",
+    "browser-image-compression": "^2.0.2",
+    "diff": "^9.0.0",
+    "docx": "^9.16.2",
+    "dompurify": "^3.5.0",
+    "fflate": "^0.8.3",
+    "file-type": "^22.3.0",
+    "heic2any": "^0.0.4",
+    "js-yaml": "^5.5.0",
+    "jspdf": "^4.2.1",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.85.0",
+    "mammoth": "^1.13.0",
+    "marked": "^18.4.0",
     "next": "16.4.6",
+    "papaparse": "^5.7.1",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
+    "prettier": "^3.10.1",
     "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react-dom": "19.3.0",
+    "xlsx": "^0.18.5",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
