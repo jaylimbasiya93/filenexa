@@ -7,6 +7,7 @@ import { TOOL_CATEGORIES } from '@/data/categories';
 import { ALL_TOOLS, searchTools } from '@/data/tools';
 import { ToolCard } from '@/components/tools/ToolCard';
 import { ToolIcon } from '@/components/common/ToolIcon';
+import { HilltopSidebarAd } from '@/components/common/HilltopSidebarAd';
 
 export function ToolDirectoryClient() {
   const [query, setQuery] = useState('');
@@ -20,8 +21,8 @@ export function ToolDirectoryClient() {
   return (
     <div className="grid gap-8 lg:grid-cols-12">
       {/* Category Sidebar */}
-      <aside className="lg:col-span-3">
-        <div className="sticky top-20 rounded-2xl border border-slate-200 bg-white p-4 shadow-xs dark:border-slate-800 dark:bg-slate-900">
+      <aside className="space-y-6 lg:col-span-3">
+        <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs dark:border-slate-800 dark:bg-slate-900">
           <h2 className="px-2 text-xs font-semibold tracking-wider text-slate-500 uppercase">
             Categories
           </h2>
@@ -65,6 +66,15 @@ export function ToolDirectoryClient() {
             })}
           </ul>
         </div>
+
+        <HilltopSidebarAd
+          zoneId="directory-sidebar-1"
+          src="//juvenilechoice.com/bfX/Vrs.dAG/lG0iY/WmcY/desmE9ouXZ/U/l/krPjTCcL2-OPDgc/1INITfMbt-NZzdYy4/NPzZUq1eNXwn"
+        />
+        <HilltopSidebarAd
+          zoneId="directory-sidebar-2"
+          src="//juvenilechoice.com/b.XWVGsidnGYlu0MYbWFcE/me/mV9IuCZZUcl/kePTTUcX2bOBD/cO1ONQzAc_t-N/zhYR4GNzzVUp4hMbQb"
+        />
       </aside>
 
       {/* Main Grid */}

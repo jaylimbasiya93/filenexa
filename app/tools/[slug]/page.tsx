@@ -14,6 +14,7 @@ import {
 import { JsonLd } from '@/components/seo/JsonLd';
 import { SupportBadge } from '@/components/common/SupportBadge';
 import { AdSlot } from '@/components/common/AdSlot';
+import { HilltopSidebarAd } from '@/components/common/HilltopSidebarAd';
 import { ToolWorkspaceRouter } from '@/components/tools/ToolWorkspaceRouter';
 import { ToolCard } from '@/components/tools/ToolCard';
 
@@ -240,7 +241,10 @@ export default async function ToolPage({
 
         {/* Desktop Sidebar */}
         <aside className="space-y-6 lg:col-span-4">
-          <AdSlot slotId={`tool-sidebar-${tool.slug}`} variant="sidebar" className="my-0" />
+          <HilltopSidebarAd
+            zoneId="sidebar-1"
+            src="//juvenilechoice.com/bfX/Vrs.dAG/lG0iY/WmcY/desmE9ouXZ/U/l/krPjTCcL2-OPDgc/1INITfMbt-NZzdYy4/NPzZUq1eNXwn"
+          />
 
           <div className="rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
             <h2 className="text-sm font-semibold text-slate-900 dark:text-white">
@@ -273,6 +277,11 @@ export default async function ToolPage({
               </div>
             </dl>
           </div>
+
+          <HilltopSidebarAd
+            zoneId="sidebar-2"
+            src="//juvenilechoice.com/b.XWVGsidnGYlu0MYbWFcE/me/mV9IuCZZUcl/kePTTUcX2bOBD/cO1ONQzAc_t-N/zhYR4GNzzVUp4hMbQb"
+          />
         </aside>
       </div>
 
